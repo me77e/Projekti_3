@@ -8,18 +8,21 @@
 </head>
 <body>
 
-    <header>
-        <h1>Sääennuste</h1>
-        <p>Kirjoita ensin haluttu päivämäärä ja valitse sen jälkeen kaupunki. Paina hae painiketta ja näin saat halutun sääennusteen.</p>
-    </header>
+<main class="sivu">
+    <div class="vasen">
+        <header>
+            <h1>Sääennuste</h1>
+            <p>Kirjoita ensin haluttu päivämäärä ja valitse sen jälkeen kaupunki. Paina hae painiketta ja näin saat halutun sääennusteen.</p>
+        </header>
 
-<main>
-     <form>
-        <label for="paivamaara">PÄIVÄMÄÄRÄ</label>
-<input type="date" id="paivamaara" name="paivamaara" required>
-        
+        <form class="paneeli">
             <div>
-                <label for="kaupunki">VALITSE KAUPUNKI</label>
+                <label for="paivamaara">Päivämäärä</label>
+                <input type="date" id="paivamaara" name="paivamaara" required>
+            </div>
+
+            <div>
+                <label for="kaupunki">Valitse kaupunki</label>
                 <select id="kaupunki">
                     <option value="">Valitse kaupunki</option>
                     <option value="Helsinki">Helsinki</option>
@@ -31,15 +34,17 @@
             </div>
 
             <div>
-                <label for="omaKaupunki">TAI HAE MUU KAUPUNKI</label>
+                <label for="omaKaupunki">Tai hae muu kaupunki</label>
                 <input type="text" id="omaKaupunki" placeholder="Helsinki">
             </div>
 
             <button type="submit">HAE</button>
         </form>
+    </div>
 
-        <section id="saaennuste"></section>
-    </main>
-    <script src="js/script.js"></script>
+    <section id="saaennuste"></section>
+</main>
+
+<script src="js/script.js"></script>
 </body>
 </html>

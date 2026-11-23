@@ -7,108 +7,186 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #ffffff;
-    color: #000000;
+    color: #000;
+    min-height: 100vh;
+    background-color: #c9d6e6;
+}
+
+/* Kaksi saraketta: lomake vasemmalla, sää oikealla */
+.sivu {
+    display: flex;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    align-items: flex-start;
+}
+
+.vasen {
+    flex: 0 0 340px;
 }
 
 /* Otsikko ja ohjeteksti */
-header {
-    text-align: center;
-    padding-top: 50px;
-}
-
-h1 {
-    font-size: 36px;
-    margin-bottom: 30px;
+header h1 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 12px;
+    padding-left: 20px;
 }
 
 header p {
-    font-size: 20px;
-    line-height: 1.5;
-    max-width: 750px;
-    margin: 0 auto;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 30px;
 }
 
-/* Lomakkeen sijoittelu */
-main {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 35px;
+/* Läpikuultava paneeli */
+.paneeli,
+.kortti,
+#saaennuste > p {
+    background: rgba(130, 138, 155, 0.45);
+    border-radius: 8px;
 }
 
-form {
+/* Lomake */
+form.paneeli {
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 25px;
+    padding: 30px 30px 35px;
+    width: 240px;
+    margin-left: 40px;
 }
 
 form div {
     display: flex;
     flex-direction: column;
-    width: 230px;
 }
 
-/* Kaupunki- ja päivämääräkentät */
 label {
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
+    font-size: 18px;
+    margin-bottom: 12px;
 }
 
-input {
+input,
+select {
     width: 100%;
-    height: 45px;
-    padding: 10px;
+    height: 28px;
+    padding: 4px 10px;
     border: 1px solid #777;
-    background-color: white;
-    font-size: 14px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.5);
+    font-size: 16px;
+}
+
+select {
+    cursor: pointer;
 }
 
 /* HAE-painike */
 button {
-    width: 150px;
-    height: 40px;
-    margin-top: 15px;
-    background-color: black;
-    color: white;
+    width: 100%;
+    height: 32px;
+    background: #111827;
+    color: #fff;
     border: none;
-    font-size: 12px;
-    font-weight: bold;
+    border-radius: 3px;
+    font-size: 16px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #333333;
+    background: #333;
 }
 
-/* Mobiilinäkymä */ 
-@media (max-width: 600px) {
-    header {
-        padding: 40px 20px 0;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    header p {
-        font-size: 16px;
-    }
-
-    main {
-        margin-top: 30px;
-    }
+/* Sääkortit */
+#saaennuste {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 380px;
 }
 
-/* Pudotusvalikko */
-select {
-    width: 100%;
-    height: 45px;
-    padding: 10px;
-    border: 1px solid #777;
-    background-color: white;
-    font-size: 14px;
+/* Virhe- ja ilmoitusteksti */
+#saaennuste > p {
+    padding: 20px;
+}
+
+.kortti summary {
+    list-style: none;
     cursor: pointer;
+    padding: 18px 25px;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.kortti summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Nuoli kortin oikeassa reunassa */
+.kortti summary::after {
+    content: "↓";
+    font-size: 18px;
+    transition: transform 0.2s;
+}
+
+.kortti[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.kortti-sisalto {
+    padding: 5px 25px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.kortti-sisalto p {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.kortti-sisalto strong {
+    font-weight: normal;
+    margin-left: auto;
+}
+
+.kortti-sisalto .kuvaus {
+    font-size: 14px;
+    text-transform: capitalize;
+    opacity: 0.8;
+}
+
+.tuulinuoli {
+    display: inline-block;
+}
+
+/* Mobiilinäkymä: sarakkeet allekkain */
+@media (max-width: 800px) {
+    .sivu {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 20px;
+    }
+
+    .vasen {
+        flex: none;
+        width: 100%;
+    }
+
+    form.paneeli {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    #saaennuste {
+        max-width: none;
+        width: 100%;
+    }
 }
