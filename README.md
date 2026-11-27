@@ -19,7 +19,7 @@ Toiminto 3: Sääennusteen näyttäminen - Sovellus näyttää valitun kaupungin
 ### Rautalankamalli / luonnos
 
 Rautalankamalli
-![Rautalankamalli](image/sääennuste.png)
+![Rautalankamalli](image/rautalanka.png)
 
 
 ## Verkkolinkit
@@ -40,6 +40,7 @@ HTML – Verkkosovelluksen rakenne ja lomakekentät.
 CSS – Sivuston ulkoasu ja asettelu.
 JavaScript – Sovelluksen toiminnallisuus, käyttäjän syötteiden käsittely ja sääennusteiden näyttäminen.
 OpenWeatherMap API – Kaupunkien sijaintitietojen ja sääennusteiden hakeminen.
+jQuary-kirjasto - 
 
 
 ## Sovelluksen käyttö
@@ -52,7 +53,7 @@ JavaScript käsittelee rajapinnasta saadut tiedot ja suodattaa ennusteet käytt�
 Esimerkki kuvan lisäämisestä:
 
 ## Kuvakaappaus sovelluksesta
-![Kuvakaappaus sovelluksesta](image/kuvakaappaus.png)
+![Kuvakaappaus sovelluksesta](image/nayttökuva.png)
 
 ## Tunnetut virheet / puutteet
 - Sääennusteen hakeminen onnistuu vain jos päivämäärän syöttää ensin. 
@@ -67,10 +68,11 @@ Projektia työstetty yhdessä.
 Pohdi työtäsi ja oppimisprosessiasi.
 
 Missä onnistuin?
--Onnistuimme luomaan toimivan sovelluksen, joka tarjoaa käyttäjälle mahdollisuuden hakea haluamansa paikkakunnan sääennusteen.
+-Onnistuimme luomaan toimivan sovelluksen, joka tarjoaa käyttäjälle mahdollisuuden hakea haluamansa paikkakunnan sääennusteen ja lisäämään edellisen projektin pohjalle visuaalisuutta sivulle. 
 
 Mikä oli haastavaa? 
--
+- jQuary:stä hakeminen elementtejä. 
+
 Mitä parantaisin, jos aikaa olisi enemmän?
 
 - 
@@ -91,9 +93,9 @@ Openweather Current & Forecast https://openweathermap.org/api/current?collection
 
 Kuvalähde
 
-Käytetty tekoälytyökalu: Calude code
+Käytetty tekoälytyökalu: Claude code
 
-Miten työkalua käytettiin: Pyysin tekoälyä auttamaan css tyylin luomisessa rautalankamallia kuvaa hyödyntäen. 
+Miten työkalua käytettiin: Pyysin tekoälyä auttamaan css tyylin luomisessa rautalankamalli kuvaa hyödyntäen. Käytimme tekoälyä visuaalisen asettelun tukena ja apuna jQuery-kirjaston käyttämiseen. 
 
 ## Lisenssi
 Tämä projekti on lisensoitu MIT-lisenssillä.

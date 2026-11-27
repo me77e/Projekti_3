@@ -1,5 +1,5 @@
 // API key
-const API_KEY = "oma_api_key";
+const API_KEY = "6690c166668c2a6ddb49a651c8f3990e";
 
 // Näytetään ilmoitus oikeassa sarakkeessa
 function naytaViesti(teksti) {
