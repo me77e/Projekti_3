@@ -24,11 +24,11 @@ Rautalankamalli
 
 ## Verkkolinkit
 
-- **Julkaistu sovellus:** https://me77e.github.io/Projekti_2/
+- **Julkaistu sovellus:** https://me77e.github.io/Projekti_3/
 
-- **GitHub-repositorio:** https://github.com/me77e/Projekti_2
+- **GitHub-repositorio:** https://github.com/me77e/Projekti_3
 
-- **Projektin videoesittely:** [Linkki videoon](https://youtu.be/oXFkePhno3I)
+- **Projektin videoesittely:** [Linkki videoon](https://youtu.be/5mrXCWdTYlc)
 
 
 ## Tietoja sovelluksesta
