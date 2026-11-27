@@ -19,7 +19,7 @@ Toiminto 3: Sääennusteen näyttäminen - Sovellus näyttää valitun kaupungin
 ### Rautalankamalli / luonnos
 
 Rautalankamalli
-![Rautalankamalli](image/rautalanka.png)
+![Rautalankamalli](images/rautalanka.png)
 
 
 ## Verkkolinkit
@@ -53,7 +53,7 @@ JavaScript käsittelee rajapinnasta saadut tiedot ja suodattaa ennusteet käytt�
 Esimerkki kuvan lisäämisestä:
 
 ## Kuvakaappaus sovelluksesta
-![Kuvakaappaus sovelluksesta](image/nayttökuva.png)
+![Kuvakaappaus sovelluksesta](images/nayttökuva.png)
 
 ## Tunnetut virheet / puutteet
 - Sääennusteen hakeminen onnistuu vain jos päivämäärän syöttää ensin. 
